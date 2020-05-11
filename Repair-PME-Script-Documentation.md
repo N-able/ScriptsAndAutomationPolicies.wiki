@@ -1,3 +1,5 @@
+![Repair-PME Logo](https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/WikiFiles/Repair-PME/Repair-PME_Logo_Small.png)
+
 ### What is Repair-PME?
 Repair-PME is a script provided to the community that repairs Solarwinds MSP Patch Management Engine (PME) used by Solarwinds N-Central. If for any reason reason it becomes corrupt, fails an upgrade or installation process PME-Repair should be able to fix it in the majority of scenarios. 
 
