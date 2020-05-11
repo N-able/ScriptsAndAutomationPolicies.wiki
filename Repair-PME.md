@@ -23,7 +23,7 @@ Yes, just add the code to a '**Run Powershell Script**' object in Automation Man
 
 ## Can I use Repair-PME for self-healing within N-Central?
 
-The answer is yes but with caution. If you are using the **Get-PMEServices** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours to so to install from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to update it.
+The answer is yes but with caution. If you are using the **Get-PMEServices** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours before it installs from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to gracefully update it.
 
 ## System Requirements
 
