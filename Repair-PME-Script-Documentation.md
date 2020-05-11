@@ -17,9 +17,9 @@ Repair-PME does the following:
 * Silently installs PME
 * Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has ended
 
-## Can I use Repair-PME in an Automation Policy within N-Central?
+## Can I use Repair-PME in an Automation Policy (AMP) within N-Central?
 
-Yes, just add the code to a '**Run Powershell Script**' object in Automation Manager. It is the recommended method of using this script.
+Yes, just add the code to a '**Run Powershell Script**' object in Automation Manager, save the AMP as 'Repair-PME' and upload to your N-Central server. It is the recommended method of using this script.
 
 ## Can I use Repair-PME for self-healing within N-Central?
 
