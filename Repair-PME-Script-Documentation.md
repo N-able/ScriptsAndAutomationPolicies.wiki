@@ -14,7 +14,7 @@ Repair-PME does the following:
 * Terminates any currently running stances of **PMESetup,** **CacheServiceSetup**, **RPCServerServiceSetup**
 * Cleanup cached files from '**C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService**' and '**C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService\cache**'
 * Obtains, checks and downloads (if required) the latest available version of PME
-* Silently installs PME
+* Silently installs PME (PME Agent, Cache Service and RPC Server Service)
 * Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has ended
 
 ## Can I use Repair-PME in an Automation Policy (AMP) within N-Central?
