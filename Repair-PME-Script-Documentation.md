@@ -8,14 +8,14 @@ Repair-PME was created as I was getting frustrated with having to spend time try
 ## What does Repair-PME do?
 
 Repair-PME does the following:
-* Checks to ensure script is run elevated (as an administrator) to ensure all necessary actions can be performed
-* Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has started
-* Invokes Solarwinds Diagnostics Tool and silently saves the log capture to '**C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**'. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME release more robust.
-* Terminates any currently running stances of **PMESetup,** **CacheServiceSetup**, **RPCServerServiceSetup**
-* Cleanup cached files from '**C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService**' and '**C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService\cache**'
-* Obtains, checks and downloads (if required) the latest available version of PME
-* Silently installs PME (PME Agent, Cache Service and RPC Server Service)
-* Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has ended
+* Checks to ensure script is run elevated (as an administrator) to ensure all necessary actions can be performed.
+* Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has started.
+* Invokes Solarwinds Diagnostics Tool and silently saves the log capture to **C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME release more robust.
+* Terminates any currently running instances of **PMESetup,** **CacheServiceSetup** and **RPCServerServiceSetup**.
+* Cleanup cached files from **C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService** and **C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService\cache**.
+* Obtains, checks and downloads (if required) the latest available version of PME.
+* Silently installs PME (PME Agent, Cache Service and RPC Server Service).
+* Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has ended.
 
 ## Can I use Repair-PME in an Automation Policy (AMP) within N-Central?
 
