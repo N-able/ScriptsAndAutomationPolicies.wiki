@@ -8,7 +8,7 @@ Repair-PME was created as I was getting frustrated with having to spend time try
 ## What does Repair-PME do?
 
 Repair-PME does the following:
-* Checks to ensure script is run elevated to ensure all necessary actions can be performed
+* Checks to ensure script is run elevated (as an administrator) to ensure all necessary actions can be performed
 * Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has started
 * Invokes Solarwinds Diagnostics Tool and silently saves the log capture to '**C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**'. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME release more robust.
 * Terminates any currently running stances of **PMESetup,** **CacheServiceSetup**, **RPCServerServiceSetup**
@@ -21,6 +21,18 @@ Repair-PME does the following:
 
 The answer is yes but with caution. If you are using the **Get-PMEServices** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours to so to install from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to update it.
 
+## System Requirements
+
+**Operating System:**
+Any OS that can install the Solarwinds MSP Patch Management Engine (PME). The OS should officially supported by Solarwinds (this can be found in the N-Central release notes).
+
+**PowerShell:**
+* 2.0
+
+**.Net Framework:**
+* 4.5.2
+
 ## Feedback or Issues?
 
 Feedback is always appreciated and I look to improve this script where I can. If you have any issues with it or would like to suggest improvements please do raise an Issue in GitHub. Alternatively reach out to me (Ashley How) in the N-Able Slack Community (**n-able.slack.com**).
+
