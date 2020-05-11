@@ -7,7 +7,7 @@ Repair-PME was created as I was getting frustrated with having to spend time try
 
 ## What does Repair-PME do?
 
-Repair-PME does the following:
+Repair-PME does the following with logic and error handling to operate as user-friendly as possible:
 * Checks to ensure script is run elevated (as an administrator) to ensure all necessary actions can be performed.
 * Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has started.
 * Invokes Solarwinds Diagnostics Tool and silently saves the log capture to **C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME releases more robust.
