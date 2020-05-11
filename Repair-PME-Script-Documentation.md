@@ -29,7 +29,7 @@ Repair-PME does the following with logic and error handling to operate as user-f
 
 Yes, just add the code to a '**Run Powershell Script**' object in Automation Manager, save the AMP as 'Repair-PME' and upload to your N-Central server. It is the recommended method of using this script via N-Central.
 
-## Can I use Repair-PME interactively from PowerShell or via N-Central?
+## Can I use Repair-PME from PowerShell interactively or via N-Central?
 
 Yes, if you wish to do so. Please be aware your execution policy is set to allow this to run though.
 
