@@ -41,7 +41,7 @@ The answer is yes but with caution. If you are using the **Get-PMEServices** scr
 https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/Repair-PME.ps1
 
 ## Demonstration
-Below is an image of Repair-PME when run interactively from PowerShell.
+Below is an GIF of Repair-PME in action run from PowerShell.
 
 ![Repair-PME Demo](https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/WikiFiles/Repair-PME/Repair-PME-Demo.gif)
 
