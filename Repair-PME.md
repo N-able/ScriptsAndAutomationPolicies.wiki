@@ -23,4 +23,4 @@ The answer is yes but with caution. If you are using the **Get-PMEServices** scr
 
 ## Feedback or Issues?
 
-Feedback is always appreciated and I look to improve this script where I can. If you have any issues with it or would like to suggest improvements please do raise an Issue in GitHub. Alternatively reach out to me in the N-Able Slack Community (**n-able.slack.com**).
+Feedback is always appreciated and I look to improve this script where I can. If you have any issues with it or would like to suggest improvements please do raise an Issue in GitHub. Alternatively reach out to me (Ashley How) in the N-Able Slack Community (**n-able.slack.com**).
