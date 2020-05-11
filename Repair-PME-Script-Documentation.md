@@ -24,10 +24,10 @@ Repair-PME does the following with logic and error handling to operate as user-f
 ### System Requirements
 
 **Operating System:**
-* Any OS that can install the Solarwinds MSP Patch Management Engine (PME) and is officially supported by Solarwinds (this can be found in the N-Central release notes).
+* _Any OS that can install the Solarwinds MSP Patch Management Engine (PME) and is officially supported by Solarwinds (this can be found in the N-Central release notes)._
 
 **PowerShell:**
-* 2.0
+* _2.0_
 
 ### Can I use Repair-PME in an Automation Policy (AMP) within N-Central?
 
@@ -39,10 +39,10 @@ Yes, if you wish to do so. Please be aware your execution policy is set to allow
 
 ### Can I use Repair-PME for self-healing within N-Central?
 
-The answer is yes but with caution. If you are using the **Get-PMEServices** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours before it installs from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to gracefully update it.
+The answer is yes but with caution. If you are using the **[**Get-PMEServices**](https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/N-Central%20PME%20Services/Get-PMEServices.ps1)** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours before it installs from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to gracefully update it.
 
 ### Where can I get the latest version of Repair-PME?
-https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/Repair-PME.ps1
+**https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/Repair-PME.ps1**
 
 ### Demonstration
 Below is an GIF of Repair-PME in action run from PowerShell.
