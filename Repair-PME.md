@@ -19,7 +19,7 @@ Repair-PME does the following:
 
 ## Can I use Repair-PME in an Automation Policy within N-Central?
 
-Yes, just add the code to a 'Run Powershell Script' object in Automation Manager. It is the recommended method of using this script.
+Yes, just add the code to a '**Run Powershell Script**' object in Automation Manager. It is the recommended method of using this script.
 
 ## Can I use Repair-PME for self-healing within N-Central?
 
