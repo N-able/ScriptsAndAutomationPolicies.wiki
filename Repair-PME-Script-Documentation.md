@@ -27,7 +27,11 @@ Repair-PME does the following with logic and error handling to operate as user-f
 
 ## Can I use Repair-PME in an Automation Policy (AMP) within N-Central?
 
-Yes, just add the code to a '**Run Powershell Script**' object in Automation Manager, save the AMP as 'Repair-PME' and upload to your N-Central server. It is the recommended method of using this script.
+Yes, just add the code to a '**Run Powershell Script**' object in Automation Manager, save the AMP as 'Repair-PME' and upload to your N-Central server. It is the recommended method of using this script via N-Central.
+
+## Can I use Repair-PME interactively from PowerShell or via N-Central?
+
+Yes, if you wish to do so. Please be aware your execution policy is set to allow this to run though.
 
 ## Can I use Repair-PME for self-healing within N-Central?
 
@@ -36,6 +40,10 @@ The answer is yes but with caution. If you are using the **Get-PMEServices** scr
 ## Where can I get the latest version of Repair-PME?
 https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/Repair-PME.ps1
 
+# Demonstration
+Below is an image of Repair-PME when run interactively from PowerShell.
+
+![Repair-PME Demo](https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/WikiFiles/Repair-PME/Repair-PME-Demo.gif)
 ## Feedback or Issues?
 
 Feedback is always appreciated and I look to improve this script where I can. If you have any issues with it or would like to suggest improvements please do raise an Issue in GitHub. Alternatively reach out to me (Ashley How) in the N-Able Slack Community (**n-able.slack.com**).
