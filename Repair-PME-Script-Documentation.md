@@ -10,12 +10,20 @@ Repair-PME was created as I was getting frustrated with having to spend time try
 Repair-PME does the following:
 * Checks to ensure script is run elevated (as an administrator) to ensure all necessary actions can be performed.
 * Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has started.
-* Invokes Solarwinds Diagnostics Tool and silently saves the log capture to **C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME release more robust.
+* Invokes Solarwinds Diagnostics Tool and silently saves the log capture to **C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME releases more robust.
 * Terminates any currently running instances of **PMESetup,** **CacheServiceSetup** and **RPCServerServiceSetup**.
 * Cleanup cached files from **C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService** and **C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService\cache**.
-* Obtains, checks and downloads (if required) the latest available version of PME.
+* Obtains, checks (SHA 256 hash) and downloads (if required) the latest available version of PME from sis.n-able.com.
 * Silently installs PME (PME Agent, Cache Service and RPC Server Service).
 * Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has ended.
+
+## System Requirements
+
+**Operating System:**
+* Any OS that can install the Solarwinds MSP Patch Management Engine (PME) and is officially supported by Solarwinds (this can be found in the N-Central release notes).
+
+**PowerShell:**
+* 2.0
 
 ## Can I use Repair-PME in an Automation Policy (AMP) within N-Central?
 
@@ -25,13 +33,8 @@ Yes, just add the code to a '**Run Powershell Script**' object in Automation Man
 
 The answer is yes but with caution. If you are using the **Get-PMEServices** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours before it installs from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to gracefully update it.
 
-## System Requirements
-
-**Operating System:**
-* Any OS that can install the Solarwinds MSP Patch Management Engine (PME) and is officially supported by Solarwinds (this can be found in the N-Central release notes).
-
-**PowerShell:**
-* 2.0
+## Where can I get the latest version of Repair-PME?
+https://github.com/N-able/ScriptsAndAutomationPolicies/blob/master/Repair-PME.ps1
 
 ## Feedback or Issues?
 
