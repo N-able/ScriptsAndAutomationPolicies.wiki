@@ -1,1 +1,28 @@
-...
+# **Repair-PME**
+
+## What is Repair-PME?
+Repair-PME is a script provided to the community that repairs Solarwinds MSP Patch Management Engine (PME) used by Solarwinds N-Central. If for any reason reason it becomes corrupt, fails an upgrade or installation process PME-Repair should be able to fix it in the majority of scenarios. 
+
+## Why was Repair-PME created?
+
+Repair-PME was created as I was getting frustrated with having to spend time trying resolve issues where PME had broken and subsequently caused **Patch Status v2** to become **misconfigured** in N-Central. Obviously having this in the misconfigured state is very bad as you cannot determine what's going on with patching.
+
+## What does Repair-PME do?
+
+Repair-PME does the following:
+* Checks to ensure script is run elevated to ensure all necessary actions can be performed
+* Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has started
+* Invokes Solarwinds Diagnostics Tool and silently saves the log capture to '**C:\ProgramData\SolarWinds MSP\Repair-PME\Diagnostic Logs**'. These logs can be given to Solarwinds support for further troubleshooting hopefully resolving any bugs to make future PME release more robust.
+* Terminates any currently running stances of **PMESetup,** **CacheServiceSetup**, **RPCServerServiceSetup**
+* Cleanup cached files from '**C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService**' and '**C:\ProgramData\SolarWinds MSP\SolarWinds.MSP.CacheService\cache**'
+* Obtains, checks and downloads (if required) the latest available version of PME
+* Silently installs PME
+* Writes an application event log from source 'Repair-PME' with event ID 100 reporting script has ended
+
+## Can I use Repair-PME for self-healing within N-Central?
+
+The answer is yes but with caution. If you are using the **Get-PMEServices** script or similar code to monitor PME status it will threshold if it is out of date while a update is pending. An update normally takes up to 24 hours to so to install from time of upload on sis.n-able.com. During this time it may trigger your custom service to fail/warn. If you set to self-heal with this script it will force an upgrade rather than wait for the agent to update it.
+
+## Feedback or Issues?
+
+Feedback is always appreciated and I look to improve this script where I can. If you have any issues with it or would like to suggest improvements please do raise an Issue in GitHub. Alternatively reach out to me in the N-Able Slack Community (**n-able.slack.com**).
